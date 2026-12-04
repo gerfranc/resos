@@ -2497,3 +2497,168 @@
 2026-12-04 15:54:15 [INFO] ============================================================
 2026-12-04 15:54:15 [INFO] Polling de comandos Telegram
 2026-12-04 15:54:15 [INFO] Sin updates nuevos de Telegram
+2026-12-04 16:33:24 [INFO] ============================================================
+2026-12-04 16:33:24 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-04 16:33:24 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-04 16:33:24 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-04 16:33:24 [INFO] Modo: ejecucion unica
+2026-12-04 16:33:24 [INFO] ============================================================
+2026-12-04 16:33:24 [INFO] Iniciando chequeo de resoluciones CSJN
+2026-12-04 16:33:24 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado'] | Desde: 10/02/2026
+2026-12-04 16:33:24 [INFO] Re-verificando 25 resoluciones pendientes...
+2026-12-04 16:33:24 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183878
+2026-12-04 16:33:26 [INFO] PDF: 3356 caracteres extraidos con pdfplumber
+2026-12-04 16:33:26 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183879
+2026-12-04 16:33:28 [INFO] PDF: 3603 caracteres extraidos con pdfplumber
+2026-12-04 16:33:28 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183877
+2026-12-04 16:33:30 [INFO] PDF: 2843 caracteres extraidos con pdfplumber
+2026-12-04 16:33:30 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183881
+2026-12-04 16:33:32 [INFO] PDF: 4409 caracteres extraidos con pdfplumber
+2026-12-04 16:33:32 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183882
+2026-12-04 16:33:34 [INFO] PDF: 3007 caracteres extraidos con pdfplumber
+2026-12-04 16:33:34 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183883
+2026-12-04 16:33:36 [INFO] PDF: 2659 caracteres extraidos con pdfplumber
+2026-12-04 16:33:36 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183909
+2026-12-04 16:33:37 [INFO] PDF: 2569 caracteres extraidos con pdfplumber
+2026-12-04 16:33:37 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183903
+2026-12-04 16:33:40 [INFO] PDF: 1176 caracteres extraidos con pdfplumber
+2026-12-04 16:33:40 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183906
+2026-12-04 16:33:42 [INFO] PDF: 1192 caracteres extraidos con pdfplumber
+2026-12-04 16:33:42 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183907
+2026-12-04 16:33:45 [INFO] PDF: 1565 caracteres extraidos con pdfplumber
+2026-12-04 16:33:45 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183905
+2026-12-04 16:33:47 [INFO] PDF: 1257 caracteres extraidos con pdfplumber
+2026-12-04 16:33:47 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183904
+2026-12-04 16:33:49 [INFO] PDF: 1531 caracteres extraidos con pdfplumber
+2026-12-04 16:33:49 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183902
+2026-12-04 16:33:51 [INFO] PDF: 1232 caracteres extraidos con pdfplumber
+2026-12-04 16:33:51 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183901
+2026-12-04 16:33:54 [INFO] PDF: 2513 caracteres extraidos con pdfplumber
+2026-12-04 16:33:54 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183900
+2026-12-04 16:33:56 [INFO] PDF: 2248 caracteres extraidos con pdfplumber
+2026-12-04 16:33:56 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183899
+2026-12-04 16:33:57 [INFO] PDF: 2631 caracteres extraidos con pdfplumber
+2026-12-04 16:33:57 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183897
+2026-12-04 16:33:59 [INFO] PDF: 2083 caracteres extraidos con pdfplumber
+2026-12-04 16:33:59 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183945
+2026-12-04 16:34:01 [INFO] PDF: 1974 caracteres extraidos con pdfplumber
+2026-12-04 16:34:01 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183947
+2026-12-04 16:34:02 [INFO] PDF: 1705 caracteres extraidos con pdfplumber
+2026-12-04 16:34:02 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183944
+2026-12-04 16:34:04 [INFO] PDF: 1906 caracteres extraidos con pdfplumber
+2026-12-04 16:34:04 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183943
+2026-12-04 16:34:06 [INFO] PDF: 4303 caracteres extraidos con pdfplumber
+2026-12-04 16:34:06 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183937
+2026-12-04 16:34:08 [INFO] PDF: 2770 caracteres extraidos con pdfplumber
+2026-12-04 16:34:08 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183935
+2026-12-04 16:34:10 [INFO] PDF: 2524 caracteres extraidos con pdfplumber
+2026-12-04 16:34:10 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183934
+2026-12-04 16:34:12 [INFO] PDF: 3418 caracteres extraidos con pdfplumber
+2026-12-04 16:34:12 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183933
+2026-12-04 16:34:14 [INFO] PDF: 1977 caracteres extraidos con pdfplumber
+2026-12-04 16:34:14 [INFO] Pendientes re-verificadas: 25 | Nuevas relevantes: 0 | Expiradas: 0 | No verificables (reintento): 0
+2026-12-04 16:34:14 [INFO] Registro: 3165 resoluciones guardadas
+2026-12-04 16:34:14 [INFO] Iniciando navegador Chromium headless...
+2026-12-04 16:34:14 [INFO] Navegando a https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-04 16:34:22 [INFO] Pagina cargada
+2026-12-04 16:34:23 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-04 16:34:24 [INFO] Respuesta capturada (auto): 200 resultados (total segun servidor: 3189)
+2026-12-04 16:34:25 [INFO] Boton encontrado: button:has-text("Buscar")
+2026-12-04 16:34:25 [INFO] Esperando resultados...
+2026-12-04 16:34:25 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-04 16:34:25 [INFO] Click en Buscar
+2026-12-04 16:34:26 [INFO] Respuesta capturada (buscar): 200 resultados (total segun servidor: 3189)
+2026-12-04 16:34:26 [INFO] Respuesta de busqueda recibida
+2026-12-04 16:34:26 [INFO] Tabla con resultados detectada
+2026-12-04 16:34:26 [INFO] Fuente auto: 200 resultados | Fuente buscar: 200 resultados | Merge: 200 unicos
+2026-12-04 16:34:26 [INFO] Navegador cerrado
+2026-12-04 16:34:26 [INFO] Total resoluciones obtenidas: 200
+2026-12-04 16:34:26 [INFO] 28 resoluciones no procesadas, filtrando por contenido...
+2026-12-04 16:34:26 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183980
+2026-12-04 16:34:28 [INFO] PDF: 1675 caracteres extraidos con pdfplumber
+2026-12-04 16:34:28 [INFO]   No relevante: N°3218 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:28 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183981
+2026-12-04 16:34:29 [INFO] PDF: 1677 caracteres extraidos con pdfplumber
+2026-12-04 16:34:29 [INFO]   No relevante: N°3217 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:29 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183982
+2026-12-04 16:34:31 [INFO] PDF: 1625 caracteres extraidos con pdfplumber
+2026-12-04 16:34:31 [INFO]   No relevante: N°3216 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:31 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183979
+2026-12-04 16:34:32 [INFO] PDF: 1718 caracteres extraidos con pdfplumber
+2026-12-04 16:34:32 [INFO]   No relevante: N°3215 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:32 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183977
+2026-12-04 16:34:34 [INFO] PDF: 1604 caracteres extraidos con pdfplumber
+2026-12-04 16:34:34 [INFO]   No relevante: N°3214 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:34 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183978
+2026-12-04 16:34:35 [INFO] PDF: 1932 caracteres extraidos con pdfplumber
+2026-12-04 16:34:35 [INFO]   No relevante: N°3213 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:35 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183976
+2026-12-04 16:34:38 [INFO] PDF: 1184 caracteres extraidos con pdfplumber
+2026-12-04 16:34:38 [INFO]   No relevante: N°3212 - Dejar sin efecto la licencia con goce de haberes oportunamen
+2026-12-04 16:34:38 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183975
+2026-12-04 16:34:39 [INFO] PDF: 1742 caracteres extraidos con pdfplumber
+2026-12-04 16:34:39 [INFO]   No relevante: N°3211 - Considerar en uso de licencia con goce de haberes al Doctor 
+2026-12-04 16:34:39 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183970
+2026-12-04 16:34:41 [INFO] PDF: 1679 caracteres extraidos con pdfplumber
+2026-12-04 16:34:41 [INFO]   No relevante: N°3210 - Considerar en uso de licencia con goce de haberes a la Docto
+2026-12-04 16:34:41 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183972
+2026-12-04 16:34:42 [INFO] PDF: 1797 caracteres extraidos con pdfplumber
+2026-12-04 16:34:42 [INFO]   No relevante: N°3209 - Considerar en uso de licencia con goce de haberes a la Docto
+2026-12-04 16:34:42 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183973
+2026-12-04 16:34:44 [INFO] PDF: 1969 caracteres extraidos con pdfplumber
+2026-12-04 16:34:44 [INFO]   No relevante: N°3208 - Considerar en uso de licencia con goce de haberes a la Docto
+2026-12-04 16:34:44 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183971
+2026-12-04 16:34:45 [INFO] PDF: 1671 caracteres extraidos con pdfplumber
+2026-12-04 16:34:45 [INFO]   No relevante: N°3207 - Considerar en uso de licencia con goce de haberes a la Docto
+2026-12-04 16:34:45 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183974
+2026-12-04 16:34:47 [INFO] PDF: 1621 caracteres extraidos con pdfplumber
+2026-12-04 16:34:47 [INFO]   No relevante: N°3206 - Considerar en uso de licencia con goce de haberes a la Docto
+2026-12-04 16:34:47 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183969
+2026-12-04 16:34:48 [INFO] PDF: 1643 caracteres extraidos con pdfplumber
+2026-12-04 16:34:48 [INFO]   No relevante: N°3205 - No hacer lugar a lo solicitado al recurso de reconsideración
+2026-12-04 16:34:48 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183968
+2026-12-04 16:34:50 [INFO] PDF: 2607 caracteres extraidos con pdfplumber
+2026-12-04 16:34:50 [INFO]   No relevante: N°3204 - Conceder autorización para ejercer la docencia al Doctor Jua
+2026-12-04 16:34:50 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183967
+2026-12-04 16:34:51 [INFO] PDF: 2729 caracteres extraidos con pdfplumber
+2026-12-04 16:34:51 [INFO]   No relevante: N°3203 - Conceder autorización para ejercer la docencia a la Doctora 
+2026-12-04 16:34:51 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183966
+2026-12-04 16:34:53 [INFO] PDF: 2606 caracteres extraidos con pdfplumber
+2026-12-04 16:34:53 [INFO]   No relevante: N°3202 - Conceder autorización para ejercer la docencia al Doctor San
+2026-12-04 16:34:53 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183965
+2026-12-04 16:34:55 [INFO] PDF: 1235 caracteres extraidos con pdfplumber
+2026-12-04 16:34:55 [INFO]   No relevante: N°3201 - No hacer lugar a lo solicitado por María Florencia GIMÉNEZ.-
+2026-12-04 16:34:55 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183964
+2026-12-04 16:34:56 [INFO] PDF: 2490 caracteres extraidos con pdfplumber
+2026-12-04 16:34:56 [INFO]   No relevante: N°3200 - Bonificación adicional por título a favor de Amalia María RE
+2026-12-04 16:34:56 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183961
+2026-12-04 16:34:58 [INFO] PDF: 1438 caracteres extraidos con pdfplumber
+2026-12-04 16:34:58 [INFO]   No relevante: N°3199 - Dejar sin efecto la Resolución N° <a class='text-secondary' 
+2026-12-04 16:34:58 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183963
+2026-12-04 16:34:59 [INFO] PDF: 2199 caracteres extraidos con pdfplumber
+2026-12-04 16:34:59 [INFO]   No relevante: N°3198 - Conceder licencia sin goce de haberes a Martina María BOBEK.
+2026-12-04 16:34:59 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183962
+2026-12-04 16:35:00 [INFO] PDF: 2287 caracteres extraidos con pdfplumber
+2026-12-04 16:35:00 [INFO]   No relevante: N°3197 - Conceder licencia sin goce de haberes a Sol Camila Rosa GUIL
+2026-12-04 16:35:00 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183960
+2026-12-04 16:35:02 [INFO] PDF: 2302 caracteres extraidos con pdfplumber
+2026-12-04 16:35:02 [INFO]   No relevante: N°3196 - Conceder licencia sin goce de haberes a Facundo CORCUERA.-
+2026-12-04 16:35:02 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183958
+2026-12-04 16:35:04 [INFO] PDF: 2854 caracteres extraidos con pdfplumber
+2026-12-04 16:35:04 [INFO]   No relevante: N°3195 - Conceder licencia sin goce de haberes a Carlota FOGLIA.-
+2026-12-04 16:35:04 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183959
+2026-12-04 16:35:06 [INFO] PDF: 2906 caracteres extraidos con pdfplumber
+2026-12-04 16:35:06 [INFO]   No relevante: N°3194 - Conceder licencia sin goce de haberes a Sasha Janne PEDERSEN
+2026-12-04 16:35:06 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183955
+2026-12-04 16:35:07 [INFO] PDF: 2552 caracteres extraidos con pdfplumber
+2026-12-04 16:35:07 [INFO]   No relevante: N°3193 - Contratar con la firma ASPECT SOLUTIONS S.R.L. la adquisició
+2026-12-04 16:35:07 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183953
+2026-12-04 16:35:09 [INFO] PDF: 1959 caracteres extraidos con pdfplumber
+2026-12-04 16:35:09 [INFO]   No relevante: N°3192 - Autorizar a liquidar y abonar a la Dirección General de Gest
+2026-12-04 16:35:09 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183954
+2026-12-04 16:35:11 [INFO] PDF: 1325 caracteres extraidos con pdfplumber
+2026-12-04 16:35:11 [INFO]   No relevante: N°3191 - Autorizar a liquidar y abonar a la firma TOPET  ADRIAN HORAC
+2026-12-04 16:35:11 [INFO] Ninguna de las 28 nuevas es relevante
+2026-12-04 16:35:11 [INFO] Telegram: mensaje enviado
+2026-12-04 16:35:11 [INFO] Registro: 3193 resoluciones guardadas
+2026-12-04 16:35:11 [INFO] Completado: 0 relevantes de 28 nuevas
