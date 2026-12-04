@@ -2375,3 +2375,109 @@
 2026-12-03 10:18:15 [INFO] ============================================================
 2026-12-03 10:18:15 [INFO] Polling de comandos Telegram
 2026-12-03 10:18:16 [INFO] Sin updates nuevos de Telegram
+2026-12-04 07:03:04 [INFO] ============================================================
+2026-12-04 07:03:04 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-04 07:03:04 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-04 07:03:04 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-04 07:03:04 [INFO] Modo: ejecucion unica
+2026-12-04 07:03:04 [INFO] ============================================================
+2026-12-04 07:03:04 [INFO] Iniciando chequeo de resoluciones CSJN
+2026-12-04 07:03:04 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado'] | Desde: 10/02/2026
+2026-12-04 07:03:04 [INFO] Re-verificando 17 resoluciones pendientes...
+2026-12-04 07:03:04 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183878
+2026-12-04 07:03:06 [INFO] PDF: 3356 caracteres extraidos con pdfplumber
+2026-12-04 07:03:06 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183879
+2026-12-04 07:03:07 [INFO] PDF: 3603 caracteres extraidos con pdfplumber
+2026-12-04 07:03:07 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183877
+2026-12-04 07:03:09 [INFO] PDF: 2843 caracteres extraidos con pdfplumber
+2026-12-04 07:03:09 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183881
+2026-12-04 07:03:10 [INFO] PDF: 4409 caracteres extraidos con pdfplumber
+2026-12-04 07:03:10 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183882
+2026-12-04 07:03:11 [INFO] PDF: 3007 caracteres extraidos con pdfplumber
+2026-12-04 07:03:11 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183883
+2026-12-04 07:03:13 [INFO] PDF: 2659 caracteres extraidos con pdfplumber
+2026-12-04 07:03:13 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183909
+2026-12-04 07:03:14 [INFO] PDF: 2569 caracteres extraidos con pdfplumber
+2026-12-04 07:03:14 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183903
+2026-12-04 07:03:16 [INFO] PDF: 1176 caracteres extraidos con pdfplumber
+2026-12-04 07:03:16 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183906
+2026-12-04 07:03:18 [INFO] PDF: 1192 caracteres extraidos con pdfplumber
+2026-12-04 07:03:18 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183907
+2026-12-04 07:03:20 [INFO] PDF: 1565 caracteres extraidos con pdfplumber
+2026-12-04 07:03:20 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183905
+2026-12-04 07:03:22 [INFO] PDF: 1257 caracteres extraidos con pdfplumber
+2026-12-04 07:03:22 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183904
+2026-12-04 07:03:24 [INFO] PDF: 1531 caracteres extraidos con pdfplumber
+2026-12-04 07:03:24 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183902
+2026-12-04 07:03:26 [INFO] PDF: 1232 caracteres extraidos con pdfplumber
+2026-12-04 07:03:26 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183901
+2026-12-04 07:03:28 [INFO] PDF: 2513 caracteres extraidos con pdfplumber
+2026-12-04 07:03:28 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183900
+2026-12-04 07:03:29 [INFO] PDF: 2248 caracteres extraidos con pdfplumber
+2026-12-04 07:03:29 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183899
+2026-12-04 07:03:30 [INFO] PDF: 2631 caracteres extraidos con pdfplumber
+2026-12-04 07:03:30 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183897
+2026-12-04 07:03:32 [INFO] PDF: 2083 caracteres extraidos con pdfplumber
+2026-12-04 07:03:32 [INFO] Pendientes re-verificadas: 17 | Nuevas relevantes: 0 | Expiradas: 0 | No verificables (reintento): 0
+2026-12-04 07:03:32 [INFO] Registro: 3154 resoluciones guardadas
+2026-12-04 07:03:32 [INFO] Iniciando navegador Chromium headless...
+2026-12-04 07:03:35 [INFO] Navegando a https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-04 07:03:43 [INFO] Pagina cargada
+2026-12-04 07:03:43 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-04 07:03:45 [INFO] Respuesta capturada (auto): 200 resultados (total segun servidor: 3161)
+2026-12-04 07:03:45 [INFO] Boton encontrado: button:has-text("Buscar")
+2026-12-04 07:03:45 [INFO] Esperando resultados...
+2026-12-04 07:03:45 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-04 07:03:45 [INFO] Click en Buscar
+2026-12-04 07:03:47 [INFO] Respuesta capturada (buscar): 200 resultados (total segun servidor: 3161)
+2026-12-04 07:03:47 [INFO] Respuesta de busqueda recibida
+2026-12-04 07:03:47 [INFO] Tabla con resultados detectada
+2026-12-04 07:03:47 [INFO] Fuente auto: 200 resultados | Fuente buscar: 200 resultados | Merge: 200 unicos
+2026-12-04 07:03:47 [INFO] Navegador cerrado
+2026-12-04 07:03:47 [INFO] Total resoluciones obtenidas: 200
+2026-12-04 07:03:47 [INFO] 11 resoluciones no procesadas, filtrando por contenido...
+2026-12-04 07:03:47 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183945
+2026-12-04 07:03:48 [INFO] PDF: 1974 caracteres extraidos con pdfplumber
+2026-12-04 07:03:48 [INFO]   No relevante: N°3190 - Autorizar a liquidar y abonar a la Dirección General de Gest
+2026-12-04 07:03:48 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183947
+2026-12-04 07:03:49 [INFO] PDF: 1705 caracteres extraidos con pdfplumber
+2026-12-04 07:03:49 [INFO]   No relevante: N°3189 - Disponer que la Dirección de Administración liquide a favor 
+2026-12-04 07:03:49 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183944
+2026-12-04 07:03:50 [INFO] PDF: 1906 caracteres extraidos con pdfplumber
+2026-12-04 07:03:50 [INFO]   No relevante: N°3188 - Autorizar a liquidar y abonar a la Dirección General de Gest
+2026-12-04 07:03:50 [INFO]   MATCH en detalle: N°3187 - Contratar con la firma VEC S.R.L. la renovación del licencia
+2026-12-04 07:03:50 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183943
+2026-12-04 07:03:52 [INFO] PDF: 4303 caracteres extraidos con pdfplumber
+2026-12-04 07:03:52 [INFO]   No relevante: N°3186 - Desestimar la impugnación contra el acto de adjudicación int
+2026-12-04 07:03:52 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183937
+2026-12-04 07:03:54 [INFO] PDF: 2770 caracteres extraidos con pdfplumber
+2026-12-04 07:03:54 [INFO]   No relevante: N°3185 - Contratar con la firma CADDEL S.A. un sistema integral de ge
+2026-12-04 07:03:54 [INFO]   MATCH en detalle: N°3184 - Contratar con la firma RINTAL S.R.L. el servicio de mantenim
+2026-12-04 07:03:54 [INFO]   MATCH en detalle: N°3183 - Contratar con las firmas VISAPEL S.A. y MBG COMERCIAL S.R.L.
+2026-12-04 07:03:54 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183935
+2026-12-04 07:03:56 [INFO] PDF: 2524 caracteres extraidos con pdfplumber
+2026-12-04 07:03:56 [INFO]   No relevante: N°3182 - Contratar con la firma HASLUN S.R.L. la provisión de insumos
+2026-12-04 07:03:56 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183934
+2026-12-04 07:03:57 [INFO] PDF: 3418 caracteres extraidos con pdfplumber
+2026-12-04 07:03:57 [INFO]   No relevante: N°3181 - Contratar con la firma EDICIONES RAP S.A. la suscripción a p
+2026-12-04 07:03:57 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=183933
+2026-12-04 07:03:59 [INFO] PDF: 1977 caracteres extraidos con pdfplumber
+2026-12-04 07:03:59 [INFO]   No relevante: N°3180 - Autorizar a liquidar y abonar a la Dirección General de Gest
+2026-12-04 07:03:59 [INFO] 3 resoluciones RELEVANTES encontradas
+2026-12-04 07:03:59 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:01 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:02 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:04 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:05 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:07 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:08 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:10 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:11 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:12 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:14 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:15 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:17 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:18 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:19 [INFO] Telegram: mensaje enviado
+2026-12-04 07:04:20 [INFO] Registro: 3165 resoluciones guardadas
+2026-12-04 07:04:20 [INFO] Completado: 3 relevantes de 11 nuevas
