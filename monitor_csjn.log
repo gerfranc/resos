@@ -5499,3 +5499,11 @@
 2026-12-17 23:43:31 [INFO] ============================================================
 2026-12-17 23:43:31 [INFO] Polling de comandos Telegram
 2026-12-17 23:43:32 [INFO] Sin updates nuevos de Telegram
+2026-12-18 02:44:22 [INFO] ============================================================
+2026-12-18 02:44:22 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-18 02:44:22 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-18 02:44:22 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-18 02:44:22 [INFO] Modo: polling de comandos Telegram
+2026-12-18 02:44:22 [INFO] ============================================================
+2026-12-18 02:44:22 [INFO] Polling de comandos Telegram
+2026-12-18 02:44:22 [INFO] Sin updates nuevos de Telegram
