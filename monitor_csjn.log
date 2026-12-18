@@ -5616,3 +5616,104 @@
 2026-12-18 08:48:43 [INFO] ============================================================
 2026-12-18 08:48:43 [INFO] Polling de comandos Telegram
 2026-12-18 08:48:44 [INFO] Sin updates nuevos de Telegram
+2026-12-18 10:13:37 [INFO] ============================================================
+2026-12-18 10:13:37 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-18 10:13:37 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-18 10:13:37 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-18 10:13:37 [INFO] Modo: ejecucion unica
+2026-12-18 10:13:37 [INFO] ============================================================
+2026-12-18 10:13:37 [INFO] Iniciando chequeo de resoluciones CSJN
+2026-12-18 10:13:37 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado'] | Desde: 10/02/2026
+2026-12-18 10:13:37 [INFO] Re-verificando 37 resoluciones pendientes...
+2026-12-18 10:13:37 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184124
+2026-12-18 10:13:40 [INFO] PDF: 2240 caracteres extraidos con pdfplumber
+2026-12-18 10:13:40 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184123
+2026-12-18 10:13:42 [INFO] PDF: 2535 caracteres extraidos con pdfplumber
+2026-12-18 10:13:42 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184122
+2026-12-18 10:13:44 [INFO] PDF: 1822 caracteres extraidos con pdfplumber
+2026-12-18 10:13:44 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184121
+2026-12-18 10:13:46 [INFO] PDF: 2617 caracteres extraidos con pdfplumber
+2026-12-18 10:13:46 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184120
+2026-12-18 10:13:48 [INFO] PDF: 2524 caracteres extraidos con pdfplumber
+2026-12-18 10:13:48 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184119
+2026-12-18 10:13:51 [INFO] PDF: 2789 caracteres extraidos con pdfplumber
+2026-12-18 10:13:51 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184116
+2026-12-18 10:13:59 [INFO] PDF: 2012 caracteres extraidos con pdfplumber
+2026-12-18 10:13:59 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184149
+2026-12-18 10:14:01 [INFO] PDF: 1988 caracteres extraidos con pdfplumber
+2026-12-18 10:14:01 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184148
+2026-12-18 10:14:04 [INFO] PDF: 1611 caracteres extraidos con pdfplumber
+2026-12-18 10:14:04 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184146
+2026-12-18 10:14:05 [INFO] PDF: 1441 caracteres extraidos con pdfplumber
+2026-12-18 10:14:05 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184143
+2026-12-18 10:14:08 [INFO] PDF: 1175 caracteres extraidos con pdfplumber
+2026-12-18 10:14:08 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184139
+2026-12-18 10:14:10 [INFO] PDF: 1047 caracteres extraidos con pdfplumber
+2026-12-18 10:14:10 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184138
+2026-12-18 10:14:13 [INFO] PDF: 1280 caracteres extraidos con pdfplumber
+2026-12-18 10:14:13 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184140
+2026-12-18 10:14:15 [INFO] PDF: 1150 caracteres extraidos con pdfplumber
+2026-12-18 10:14:15 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184147
+2026-12-18 10:14:18 [INFO] PDF: 1360 caracteres extraidos con pdfplumber
+2026-12-18 10:14:18 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184144
+2026-12-18 10:14:20 [INFO] PDF: 1575 caracteres extraidos con pdfplumber
+2026-12-18 10:14:20 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184141
+2026-12-18 10:14:22 [INFO] PDF: 1494 caracteres extraidos con pdfplumber
+2026-12-18 10:14:22 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184145
+2026-12-18 10:14:25 [INFO] PDF: 1175 caracteres extraidos con pdfplumber
+2026-12-18 10:14:25 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184142
+2026-12-18 10:14:28 [INFO] PDF: 1387 caracteres extraidos con pdfplumber
+2026-12-18 10:14:28 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184137
+2026-12-18 10:14:30 [INFO] PDF: 2216 caracteres extraidos con pdfplumber
+2026-12-18 10:14:30 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184136
+2026-12-18 10:14:32 [INFO] PDF: 1968 caracteres extraidos con pdfplumber
+2026-12-18 10:14:32 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184153
+2026-12-18 10:14:35 [INFO] PDF: 1796 caracteres extraidos con pdfplumber
+2026-12-18 10:14:35 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184179
+2026-12-18 10:14:36 [INFO] PDF: 3862 caracteres extraidos con pdfplumber
+2026-12-18 10:14:36 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184178
+2026-12-18 10:14:39 [INFO] PDF: 4269 caracteres extraidos con pdfplumber
+2026-12-18 10:14:39 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184177
+2026-12-18 10:14:41 [INFO] PDF: 2029 caracteres extraidos con pdfplumber
+2026-12-18 10:14:41 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184176
+2026-12-18 10:14:43 [INFO] PDF: 1792 caracteres extraidos con pdfplumber
+2026-12-18 10:14:43 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184175
+2026-12-18 10:14:45 [INFO] PDF: 1665 caracteres extraidos con pdfplumber
+2026-12-18 10:14:45 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184174
+2026-12-18 10:14:46 [INFO] PDF: 1547 caracteres extraidos con pdfplumber
+2026-12-18 10:14:46 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184173
+2026-12-18 10:14:49 [INFO] PDF: 1729 caracteres extraidos con pdfplumber
+2026-12-18 10:14:49 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184218
+2026-12-18 10:14:50 [INFO] PDF: 1593 caracteres extraidos con pdfplumber
+2026-12-18 10:14:50 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184215
+2026-12-18 10:14:53 [INFO] PDF: 1717 caracteres extraidos con pdfplumber
+2026-12-18 10:14:53 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184216
+2026-12-18 10:14:54 [INFO] PDF: 1700 caracteres extraidos con pdfplumber
+2026-12-18 10:14:54 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184220
+2026-12-18 10:14:57 [INFO] PDF: 1703 caracteres extraidos con pdfplumber
+2026-12-18 10:14:57 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184219
+2026-12-18 10:14:59 [INFO] PDF: 1719 caracteres extraidos con pdfplumber
+2026-12-18 10:14:59 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184214
+2026-12-18 10:15:02 [INFO] PDF: 1681 caracteres extraidos con pdfplumber
+2026-12-18 10:15:02 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184217
+2026-12-18 10:15:04 [INFO] PDF: 1712 caracteres extraidos con pdfplumber
+2026-12-18 10:15:04 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184193
+2026-12-18 10:15:08 [INFO] PDF: 1808 caracteres extraidos con pdfplumber
+2026-12-18 10:15:08 [INFO] Pendientes re-verificadas: 37 | Nuevas relevantes: 0 | Expiradas: 0 | No verificables (reintento): 0
+2026-12-18 10:15:08 [INFO] Registro: 3303 resoluciones guardadas
+2026-12-18 10:15:08 [INFO] Iniciando navegador Chromium headless...
+2026-12-18 10:15:08 [INFO] Navegando a https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-18 10:15:21 [INFO] Pagina cargada
+2026-12-18 10:15:22 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-18 10:15:24 [INFO] Respuesta capturada (auto): 200 resultados (total segun servidor: 3299)
+2026-12-18 10:15:24 [INFO] Boton encontrado: button:has-text("Buscar")
+2026-12-18 10:15:24 [INFO] Esperando resultados...
+2026-12-18 10:15:24 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-18 10:15:24 [INFO] Click en Buscar
+2026-12-18 10:15:26 [INFO] Respuesta capturada (buscar): 200 resultados (total segun servidor: 3299)
+2026-12-18 10:15:26 [INFO] Respuesta de busqueda recibida
+2026-12-18 10:15:26 [INFO] Tabla con resultados detectada
+2026-12-18 10:15:26 [INFO] Fuente auto: 200 resultados | Fuente buscar: 200 resultados | Merge: 200 unicos
+2026-12-18 10:15:26 [INFO] Navegador cerrado
+2026-12-18 10:15:26 [INFO] Total resoluciones obtenidas: 200
+2026-12-18 10:15:26 [INFO] Sin novedades. 200 resoluciones, todas ya procesadas.
