@@ -5608,3 +5608,11 @@
 2026-12-18 03:28:01 [INFO] Navegador cerrado
 2026-12-18 03:28:01 [INFO] Total resoluciones obtenidas: 200
 2026-12-18 03:28:01 [INFO] Sin novedades. 200 resoluciones, todas ya procesadas.
+2026-12-18 08:48:43 [INFO] ============================================================
+2026-12-18 08:48:43 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-18 08:48:43 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-18 08:48:43 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-18 08:48:43 [INFO] Modo: polling de comandos Telegram
+2026-12-18 08:48:43 [INFO] ============================================================
+2026-12-18 08:48:43 [INFO] Polling de comandos Telegram
+2026-12-18 08:48:44 [INFO] Sin updates nuevos de Telegram
