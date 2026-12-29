@@ -2190,3 +2190,89 @@
 2026-12-28 21:31:09 [INFO] ============================================================
 2026-12-28 21:31:09 [INFO] Polling de comandos Telegram
 2026-12-28 21:31:09 [INFO] Sin updates nuevos de Telegram
+2026-12-29 00:23:35 [INFO] ============================================================
+2026-12-29 00:23:35 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-29 00:23:35 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-29 00:23:35 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-29 00:23:35 [INFO] Modo: ejecucion unica
+2026-12-29 00:23:35 [INFO] ============================================================
+2026-12-29 00:23:35 [INFO] Iniciando chequeo de resoluciones CSJN
+2026-12-29 00:23:35 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado'] | Desde: 10/02/2026
+2026-12-29 00:23:35 [INFO] Re-verificando 18 resoluciones pendientes...
+2026-12-29 00:23:35 [INFO]   Expirada: N°3584
+2026-12-29 00:23:35 [INFO]   Expirada: N°3583
+2026-12-29 00:23:35 [INFO]   Expirada: N°3582
+2026-12-29 00:23:35 [INFO]   Expirada: N°3581
+2026-12-29 00:23:35 [INFO]   Expirada: N°3580
+2026-12-29 00:23:35 [INFO]   Expirada: N°3579
+2026-12-29 00:23:35 [INFO]   Expirada: N°3578
+2026-12-29 00:23:35 [INFO]   Expirada: N°3577
+2026-12-29 00:23:35 [INFO]   Expirada: N°3576
+2026-12-29 00:23:35 [INFO]   Expirada: N°3575
+2026-12-29 00:23:35 [INFO]   Expirada: N°3589
+2026-12-29 00:23:35 [INFO]   Expirada: N°3588
+2026-12-29 00:23:35 [INFO]   Expirada: N°3587
+2026-12-29 00:23:35 [INFO]   Expirada: N°3586
+2026-12-29 00:23:35 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184573
+2026-12-29 00:23:38 [INFO] PDF: 1137 caracteres extraidos con pdfplumber
+2026-12-29 00:23:38 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184576
+2026-12-29 00:23:40 [INFO] PDF: 1917 caracteres extraidos con pdfplumber
+2026-12-29 00:23:40 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184574
+2026-12-29 00:23:43 [INFO] PDF: 2240 caracteres extraidos con pdfplumber
+2026-12-29 00:23:43 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184575
+2026-12-29 00:23:46 [INFO] PDF: 1679 caracteres extraidos con pdfplumber
+2026-12-29 00:23:46 [INFO] Pendientes re-verificadas: 18 | Nuevas relevantes: 0 | Expiradas: 14 | No verificables (reintento): 0
+2026-12-29 00:23:46 [INFO] Registro: 3568 resoluciones guardadas
+2026-12-29 00:23:46 [INFO] Iniciando navegador Chromium headless...
+2026-12-29 00:23:46 [INFO] Navegando a https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-29 00:23:57 [INFO] Pagina cargada
+2026-12-29 00:23:58 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-29 00:24:00 [INFO] Respuesta capturada (auto): 200 resultados (total segun servidor: 3575)
+2026-12-29 00:24:00 [INFO] Boton encontrado: button:has-text("Buscar")
+2026-12-29 00:24:00 [INFO] Esperando resultados...
+2026-12-29 00:24:01 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-29 00:24:01 [INFO] Click en Buscar
+2026-12-29 00:24:02 [INFO] Respuesta capturada (buscar): 200 resultados (total segun servidor: 3575)
+2026-12-29 00:24:02 [INFO] Respuesta de busqueda recibida
+2026-12-29 00:24:02 [INFO] Tabla con resultados detectada
+2026-12-29 00:24:02 [INFO] Fuente auto: 200 resultados | Fuente buscar: 200 resultados | Merge: 200 unicos
+2026-12-29 00:24:02 [INFO] Navegador cerrado
+2026-12-29 00:24:02 [INFO] Total resoluciones obtenidas: 200
+2026-12-29 00:24:02 [INFO] 11 resoluciones no procesadas, filtrando por contenido...
+2026-12-29 00:24:02 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184609
+2026-12-29 00:24:06 [INFO] PDF: 2848 caracteres extraidos con pdfplumber
+2026-12-29 00:24:06 [INFO]   No relevante: N°3604 - Autorizar a la Dirección de Administración a efectuar el cor
+2026-12-29 00:24:06 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184608
+2026-12-29 00:24:08 [INFO] PDF: 1597 caracteres extraidos con pdfplumber
+2026-12-29 00:24:08 [INFO]   No relevante: N°3603 - Autorizar a liquidar y abonar a la Dirección General de Gest
+2026-12-29 00:24:08 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184607
+2026-12-29 00:24:10 [INFO] PDF: 3145 caracteres extraidos con pdfplumber
+2026-12-29 00:24:10 [INFO]   No relevante: N°3602 - Aprobar la ampliación de plazo de la obra "Consolidación y M
+2026-12-29 00:24:10 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184606
+2026-12-29 00:24:12 [INFO] PDF: 2516 caracteres extraidos con pdfplumber
+2026-12-29 00:24:12 [INFO]   No relevante: N°3601 - Autorizar los agentes afectados a tareas de soporte local re
+2026-12-29 00:24:12 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184605
+2026-12-29 00:24:14 [INFO] PDF: 1892 caracteres extraidos con pdfplumber
+2026-12-29 00:24:14 [INFO]   No relevante: N°3600 - Autorizar a liquidar y abonar a la firma DOT LIB INFORMATION
+2026-12-29 00:24:14 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184602
+2026-12-29 00:24:18 [INFO] PDF: 2979 caracteres extraidos con pdfplumber
+2026-12-29 00:24:18 [INFO]   No relevante: N°3599 - Contratar con la firma TEKNIK S.R.L. la realización de traba
+2026-12-29 00:24:18 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184601
+2026-12-29 00:24:21 [INFO] PDF: 4518 caracteres extraidos con pdfplumber
+2026-12-29 00:24:21 [INFO]   No relevante: N°3598 - Contratar con la firma TEKNIK S.R.L. el servicio de mantenim
+2026-12-29 00:24:21 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184596
+2026-12-29 00:24:24 [INFO] PDF: 4662 caracteres extraidos con pdfplumber
+2026-12-29 00:24:24 [INFO]   No relevante: N°3597 - Contratar con la firma TEKNIK S.R.L. el servicio de mantenim
+2026-12-29 00:24:24 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184595
+2026-12-29 00:24:27 [INFO] PDF: 1584 caracteres extraidos con pdfplumber
+2026-12-29 00:24:27 [INFO]   No relevante: N°3596 - Autorizar a liquidar y abonar a la firma AMX ARGENTINA S.A. 
+2026-12-29 00:24:27 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184594
+2026-12-29 00:24:31 [INFO] PDF: 4208 caracteres extraidos con pdfplumber
+2026-12-29 00:24:31 [INFO]   No relevante: N°3595 - Contratar con la firma ACLIMA DE ESCOFE VICTOR DANIEL el ser
+2026-12-29 00:24:31 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184593
+2026-12-29 00:24:34 [INFO] PDF: 4367 caracteres extraidos con pdfplumber
+2026-12-29 00:24:34 [INFO]   No relevante: N°3594 - Contratar con la firma ACLIMA DE ESCOFE VICTOR DANIEL el ser
+2026-12-29 00:24:34 [INFO] Ninguna de las 11 nuevas es relevante
+2026-12-29 00:24:35 [INFO] Telegram: mensaje enviado
+2026-12-29 00:24:35 [INFO] Registro: 3579 resoluciones guardadas
+2026-12-29 00:24:35 [INFO] Completado: 0 relevantes de 11 nuevas
