@@ -2345,3 +2345,128 @@
 2026-12-29 11:45:40 [INFO] ============================================================
 2026-12-29 11:45:40 [INFO] Polling de comandos Telegram
 2026-12-29 11:45:41 [INFO] Sin updates nuevos de Telegram
+2026-12-29 17:43:42 [INFO] ============================================================
+2026-12-29 17:43:42 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-29 17:43:42 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-29 17:43:42 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-29 17:43:42 [INFO] Modo: ejecucion unica
+2026-12-29 17:43:42 [INFO] ============================================================
+2026-12-29 17:43:42 [INFO] Iniciando chequeo de resoluciones CSJN
+2026-12-29 17:43:42 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado'] | Desde: 10/02/2026
+2026-12-29 17:43:42 [INFO] Re-verificando 11 resoluciones pendientes...
+2026-12-29 17:43:42 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184609
+2026-12-29 17:43:44 [INFO] PDF: 2848 caracteres extraidos con pdfplumber
+2026-12-29 17:43:44 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184608
+2026-12-29 17:43:45 [INFO] PDF: 1597 caracteres extraidos con pdfplumber
+2026-12-29 17:43:45 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184607
+2026-12-29 17:43:47 [INFO] PDF: 3145 caracteres extraidos con pdfplumber
+2026-12-29 17:43:47 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184606
+2026-12-29 17:43:48 [INFO] PDF: 2516 caracteres extraidos con pdfplumber
+2026-12-29 17:43:48 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184605
+2026-12-29 17:43:49 [INFO] PDF: 1892 caracteres extraidos con pdfplumber
+2026-12-29 17:43:49 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184602
+2026-12-29 17:43:51 [INFO] PDF: 2979 caracteres extraidos con pdfplumber
+2026-12-29 17:43:51 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184601
+2026-12-29 17:43:53 [INFO] PDF: 4518 caracteres extraidos con pdfplumber
+2026-12-29 17:43:53 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184596
+2026-12-29 17:43:54 [INFO] PDF: 4662 caracteres extraidos con pdfplumber
+2026-12-29 17:43:54 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184595
+2026-12-29 17:43:56 [INFO] PDF: 1584 caracteres extraidos con pdfplumber
+2026-12-29 17:43:56 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184594
+2026-12-29 17:43:58 [INFO] PDF: 4208 caracteres extraidos con pdfplumber
+2026-12-29 17:43:58 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184593
+2026-12-29 17:44:00 [INFO] PDF: 4367 caracteres extraidos con pdfplumber
+2026-12-29 17:44:00 [INFO] Pendientes re-verificadas: 11 | Nuevas relevantes: 0 | Expiradas: 0 | No verificables (reintento): 0
+2026-12-29 17:44:00 [INFO] Registro: 3579 resoluciones guardadas
+2026-12-29 17:44:00 [INFO] Iniciando navegador Chromium headless...
+2026-12-29 17:44:00 [INFO] Navegando a https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-29 17:44:08 [INFO] Pagina cargada
+2026-12-29 17:44:09 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-29 17:44:10 [INFO] Respuesta capturada (auto): 200 resultados (total segun servidor: 3599)
+2026-12-29 17:44:11 [INFO] Boton encontrado: button:has-text("Buscar")
+2026-12-29 17:44:11 [INFO] Esperando resultados...
+2026-12-29 17:44:11 [INFO] Request interceptado - fecha desde 10/02/2026, length=200
+2026-12-29 17:44:11 [INFO] Click en Buscar
+2026-12-29 17:44:13 [INFO] Respuesta capturada (buscar): 200 resultados (total segun servidor: 3599)
+2026-12-29 17:44:13 [INFO] Respuesta de busqueda recibida
+2026-12-29 17:44:13 [INFO] Tabla con resultados detectada
+2026-12-29 17:44:13 [INFO] Fuente auto: 200 resultados | Fuente buscar: 200 resultados | Merge: 200 unicos
+2026-12-29 17:44:13 [INFO] Navegador cerrado
+2026-12-29 17:44:13 [INFO] Total resoluciones obtenidas: 200
+2026-12-29 17:44:13 [INFO] 24 resoluciones no procesadas, filtrando por contenido...
+2026-12-29 17:44:13 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184635
+2026-12-29 17:44:15 [INFO] PDF: 3037 caracteres extraidos con pdfplumber
+2026-12-29 17:44:15 [INFO]   No relevante: N°3628 - Promociones en la dotación de Personal y Funcionarios de la 
+2026-12-29 17:44:15 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184636
+2026-12-29 17:44:16 [INFO] PDF: 1433 caracteres extraidos con pdfplumber
+2026-12-29 17:44:16 [INFO]   No relevante: N°3627 - Promociones en la dotación de Personal y Funcionarios de la 
+2026-12-29 17:44:16 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184638
+2026-12-29 17:44:18 [INFO] PDF: 1710 caracteres extraidos con pdfplumber
+2026-12-29 17:44:18 [INFO]   No relevante: N°3626 - Autorizar la contratación de agentes para desempeñarse en el
+2026-12-29 17:44:18 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184637
+2026-12-29 17:44:20 [INFO] PDF: 2381 caracteres extraidos con pdfplumber
+2026-12-29 17:44:20 [INFO]   No relevante: N°3625 - Autorizar la contratación de agentes para desempeñarse en la
+2026-12-29 17:44:20 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184639
+2026-12-29 17:44:21 [INFO] PDF: 2056 caracteres extraidos con pdfplumber
+2026-12-29 17:44:21 [INFO]   No relevante: N°3624 - Autorizar la contratación de agentes para desempeñarse en la
+2026-12-29 17:44:21 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184632
+2026-12-29 17:44:22 [INFO] PDF: 1117 caracteres extraidos con pdfplumber
+2026-12-29 17:44:22 [INFO]   No relevante: N°3623 - Rectificar la Resolución DA N° 3594/2026, debiendo decir: se
+2026-12-29 17:44:22 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184631
+2026-12-29 17:44:24 [INFO] PDF: 2432 caracteres extraidos con pdfplumber
+2026-12-29 17:44:24 [INFO]   No relevante: N°3622 - Contratar con la firma HASLUN S.R.L. la adquisición de pendr
+2026-12-29 17:44:24 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184630
+2026-12-29 17:44:26 [INFO] PDF: 3430 caracteres extraidos con pdfplumber
+2026-12-29 17:44:26 [INFO]   No relevante: N°3621 - Contratar con la firma JENCK S.A. el servicio de mantenimien
+2026-12-29 17:44:26 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184629
+2026-12-29 17:44:27 [INFO] PDF: 2117 caracteres extraidos con pdfplumber
+2026-12-29 17:44:27 [INFO]   No relevante: N°3620 - Conceder licencia sin goce de haberes a María Agustina MÁRQU
+2026-12-29 17:44:27 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184627
+2026-12-29 17:44:28 [INFO] PDF: 1088 caracteres extraidos con pdfplumber
+2026-12-29 17:44:28 [INFO]   No relevante: N°3619 - Prórroga de adscripción - Analía GUERRERO.-
+2026-12-29 17:44:28 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184626
+2026-12-29 17:44:30 [INFO] PDF: 1095 caracteres extraidos con pdfplumber
+2026-12-29 17:44:30 [INFO]   No relevante: N°3618 - Prórroga de adscripción - Salomé Florencia ANZARDI.-
+2026-12-29 17:44:30 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184625
+2026-12-29 17:44:32 [INFO] PDF: 1221 caracteres extraidos con pdfplumber
+2026-12-29 17:44:32 [INFO]   No relevante: N°3617 - Prórroga de adscripción - María Elisa ZUCCO.-
+2026-12-29 17:44:32 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184628
+2026-12-29 17:44:34 [INFO] PDF: 1214 caracteres extraidos con pdfplumber
+2026-12-29 17:44:34 [INFO]   No relevante: N°3616 - Prórroga de adscripción - Leticia BRUN.-
+2026-12-29 17:44:34 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184624
+2026-12-29 17:44:35 [INFO] PDF: 1198 caracteres extraidos con pdfplumber
+2026-12-29 17:44:35 [INFO]   No relevante: N°3615 - Prórroga de adscripción - Federico ALIAGA MALDONADO.-
+2026-12-29 17:44:35 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184621
+2026-12-29 17:44:36 [INFO] PDF: 1085 caracteres extraidos con pdfplumber
+2026-12-29 17:44:36 [INFO]   No relevante: N°3614 - Prórroga de adscripción - Sandra Elizabeth AYUNTA.-
+2026-12-29 17:44:36 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184614
+2026-12-29 17:44:38 [INFO] PDF: 1105 caracteres extraidos con pdfplumber
+2026-12-29 17:44:38 [INFO]   No relevante: N°3613 - Prórroga de adscripción - Fernando Javier CALDERÓN.-
+2026-12-29 17:44:38 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184620
+2026-12-29 17:44:40 [INFO] PDF: 1176 caracteres extraidos con pdfplumber
+2026-12-29 17:44:40 [INFO]   No relevante: N°3612 - Prórroga de licencia sin goce de haberes - María Alejandra V
+2026-12-29 17:44:40 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184623
+2026-12-29 17:44:41 [INFO] PDF: 1080 caracteres extraidos con pdfplumber
+2026-12-29 17:44:41 [INFO]   No relevante: N°3611 - Prórroga de adscripción - Marcos Matías MOLINA.-
+2026-12-29 17:44:41 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184619
+2026-12-29 17:44:43 [INFO] PDF: 1384 caracteres extraidos con pdfplumber
+2026-12-29 17:44:43 [INFO]   No relevante: N°3610 - Prórroga de licencia sin goce de haberes - Candela FERNÁNDEZ
+2026-12-29 17:44:43 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184615
+2026-12-29 17:44:44 [INFO] PDF: 1620 caracteres extraidos con pdfplumber
+2026-12-29 17:44:44 [INFO]   No relevante: N°3609 - Prórroga de licencia sin goce de haberes - Paula Micaela ROB
+2026-12-29 17:44:44 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184616
+2026-12-29 17:44:46 [INFO] PDF: 1280 caracteres extraidos con pdfplumber
+2026-12-29 17:44:46 [INFO]   No relevante: N°3608 - Prórroga de licencia sin goce de haberes - Candelaria VILLAN
+2026-12-29 17:44:46 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184617
+2026-12-29 17:44:47 [INFO] PDF: 1091 caracteres extraidos con pdfplumber
+2026-12-29 17:44:47 [INFO]   No relevante: N°3607 - Prórroga de adscripción - Hernán Patricio SAUX.-
+2026-12-29 17:44:47 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184622
+2026-12-29 17:44:49 [INFO] PDF: 598 caracteres extraidos con pdfplumber
+2026-12-29 17:44:49 [INFO]   No relevante: N°3606 - Aceptar la renuncia presentada por el Señor Sebastián Albert
+2026-12-29 17:44:49 [INFO] Descargando PDF: https://www.csjn.gov.ar/documentos/descargar?ID=184618
+2026-12-29 17:44:50 [INFO] PDF: 1371 caracteres extraidos con pdfplumber
+2026-12-29 17:44:50 [INFO]   No relevante: N°3605 - Prórroga de adscripción - Giselle AGNESE.-
+2026-12-29 17:44:50 [INFO] Ninguna de las 24 nuevas es relevante
+2026-12-29 17:44:51 [INFO] Telegram: mensaje enviado
+2026-12-29 17:44:51 [INFO] Registro: 3603 resoluciones guardadas
+2026-12-29 17:44:51 [INFO] Completado: 0 relevantes de 24 nuevas
