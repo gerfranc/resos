@@ -2941,3 +2941,11 @@
 2026-12-30 20:31:40 [INFO] Telegram: mensaje enviado
 2026-12-30 20:31:40 [INFO] Registro: 3609 resoluciones guardadas
 2026-12-30 20:31:40 [INFO] Completado: 0 relevantes de 2 nuevas
+2026-12-30 20:56:10 [INFO] ============================================================
+2026-12-30 20:56:10 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2026-12-30 20:56:10 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2026-12-30 20:56:10 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2026-12-30 20:56:10 [INFO] Modo: polling de comandos Telegram
+2026-12-30 20:56:10 [INFO] ============================================================
+2026-12-30 20:56:10 [INFO] Polling de comandos Telegram
+2026-12-30 20:56:10 [INFO] Sin updates nuevos de Telegram
