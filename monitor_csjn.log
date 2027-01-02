@@ -3777,3 +3777,11 @@
 2027-01-01 23:05:13 [INFO] Navegador cerrado
 2027-01-01 23:05:13 [INFO] Total resoluciones obtenidas: 200
 2027-01-01 23:05:13 [INFO] Sin novedades. 200 resoluciones, todas ya procesadas.
+2027-01-02 02:57:46 [INFO] ============================================================
+2027-01-02 02:57:46 [INFO] MONITOR CSJN - DAJUDECO (Playwright)
+2027-01-02 02:57:46 [INFO] Pagina: https://www.csjn.gov.ar/decisiones/resoluciones
+2027-01-02 02:57:46 [INFO] Filtro: ['Delitos Complejos y Crimen Organizado']
+2027-01-02 02:57:46 [INFO] Modo: polling de comandos Telegram
+2027-01-02 02:57:46 [INFO] ============================================================
+2027-01-02 02:57:46 [INFO] Polling de comandos Telegram
+2027-01-02 02:57:46 [INFO] Sin updates nuevos de Telegram
